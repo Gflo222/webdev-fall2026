@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buzzfeed Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Radio buttons for programmingLanguage         ADD IMAGES AND SOUND AND A HEADER OF THE POWERS AND KEEP THE DESCRIPTION-->
+    <h1>Find out your hidden power!!</h1>
+    
+     <div class="animals">
+        <p>Which of these animals do you feel most connected to?</p>
+        <input type="radio" id="panda" name="animal">
+        <label for="panda">1. Panda</label>  <br>
+    
+        <input type="radio" id="eagle" name="animal">
+        <label for="eagle">2. Eagle</label><br>
+    
+        <input type="radio" id="pidgeon" name="animal">
+        <label for="pidgeon">3. Pidgeon</label><br>
+
+        <input type="radio" id="salmon" name="animal">
+        <label for="salmon">4. Salmon</label><br>
+     </div>
+    
+     <div class="seasons">
+        <p>What is your favorite season?</p>
+        <input type="radio" id="winter" name="season">
+        <label for="winter">1. Winter</label><br>
+
+        <input type="radio" id="summer" name="season">
+        <label for="summer">2. Summer</label><br>
+    
+        <input type="radio" id="fall" name="season">
+        <label for="fall">3. Fall</label><br>
+
+        <input type="radio" id="spring" name="season">
+        <label for="spring">4. Spring</label><br>
+     </div>
+    
+     <div class="foods">
+        <p>Which of these side dishes do you like most?</p>
+        <input type="radio" id="french-fries" name="food">
+        <label for="french-fries">1. French Fries</label><br>
+
+        <input type="radio" id="chips-and-guac" name="food">
+        <label for="chips-and-guac">2. Chips and Guac</label><br>
+    
+        <input type="radio" id="mashed-potato" name="food">
+        <label for="mashed-potato">3. Mashed Potatoes</label><br>
+
+        <input type="radio" id="mac" name="food">
+        <label for="mac">4. Mac and Cheese</label><br>
+     </div>
+
+     <div class="choices">
+        <p>Would you rather be trapped in an empty room with,</p>
+        <input type="radio" id="babies" name="choice">
+        <label for="babies">1. Sometimes biting babies for two and a half hours</label><br>
+
+        <input type="radio" id="clowns" name="choice">
+        <label for="clowns">2. Clowns with balloons who never blink, are always smiling and always stare at you but other than turn their heads, they never move for two hours</label><br>
+    
+        <input type="radio" id="disabled" name="choice">
+        <label for="disabled">3. Complete darkness and full sound isolation and you are restrained and can’t move for five hours</label><br>
+
+        <input type="radio" id="boring" name="choice">
+        <label for="boring">4. an Xbox and controller for a week </label><br>
+     </div>
+
+    <div class="vacation">
+        <p>What is your dream vacation spot?</p>
+        <input type="radio" id="mexico" name="spot">
+        <label for="mexico">1. Beach resort in Mexico</label><br>
+
+        <input type="radio" id="ski" name="spot">
+        <label for="ski">2. Ski mountain and your room has a large party bar that is open to everyone everyday</label><br>
+    
+        <input type="radio" id="japan" name="spot">
+        <label for="japan">3. Relaxing Japanese town with many hidden places to explore</label><br>
+
+        <input type="radio" id="home" name="spot">
+        <label for="home">4.Stay at home </label><br>
+    </div>
+    <br><br>
+    
+    <button onclick="getResults()">Get Results!</button>
+
+    <div id="result">
+        <h1 id="header"></h1>
+        <img id="image">
+        <p id="description"></p>
+    </div>
+
+</body>
+</html>
