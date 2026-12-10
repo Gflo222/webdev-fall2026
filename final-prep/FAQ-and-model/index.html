@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ and Video</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="header">
+        <h1>Your Fake Client's Name</h1>
+        <p>A one-line description of your client</p>
+    </div>
+
+    <div id="main">
+
+        <!-- ---- LEVEL 1: FAQ ACCORDION (HTML only) ---- -->
+        <div class="section" >
+            <h2>Frequently Asked Questions</h2>
+            <details>
+                <summary>Will this get me more money than I have now?</summary>
+                <p>YES!</p>
+            </details>
+            
+            <details>
+                <summary>Is this trustworthy?</summary>
+                <p>YES!</p>
+            </details>
+            
+            <details>
+                <summary>Do I have to give any of my personal data?</summary>
+                <p>YES! We need your place of residency for shipping.</p>
+            </details>
+        </div>
+
+        <!-- ---- LEVEL 2 + 3: MODAL ---- -->
+        <div class="section">
+            <h2>Watch Our Video</h2>
+            <p>Click the button to see what we're all about.</p>
+            <button class="btn" id="open-modal" onclick="openModal()">Watch our video</button>
+            <dialog id="video-modal" onclose="stopVideo()"> 
+            <button class="close-btn" id="close-modal" aria-label="Close" onclick="closeModal()">&times;</button>
+            <iframe 
+                id="video"
+                class="video"
+                src="https://www.youtube.com/embed/00HGDLmo5Tk?si=pUemkx_ULtA_bDFb" 
+                title="WOW, He WON" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+            </dialog>
+           
+            <!-- TODO 5: Add a <dialog> with id="video-modal".
+                 Inside it, put a close button with id="close-modal"
+                 and onclick="closeModal()", plus a short heading
+                 and paragraph.
+                 Follow Step 2.2 in the lab.
+
+                 Level 3: you'll swap the heading and paragraph for
+                 a YouTube video (Step 3.1), then add
+                 onclose="stopVideo()" to the <dialog> tag (TODO 9). -->
+
+
+        </div>
+
+        <!-- ---- LEVEL 4 (STRETCH): JAVASCRIPT ACCORDION ---- -->
+        <div class="section">
+            <h2>More Questions</h2>
+
+            <!-- TODO 10: Add three FAQ items using the .faq-item
+                 pattern. Each question button gets
+                 onclick="toggleFaq(this)".
+                 Follow Step 4.1 in the lab. -->
+
+
+        </div>
+
+    </div>
+
+    <!-- The script goes at the END of the body so the HTML
+         above already exists when the code runs. -->
+    <script src="script.js"></script>
+
+</body>
+</html> 

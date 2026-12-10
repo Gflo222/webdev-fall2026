@@ -1,0 +1,65 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-card {
+    width: fit-content;
+    margin: 20px auto;
+    background: #fff;
+    padding: 0 30px 30px 30px;
+    border-radius: 10px;
+    border: 2px lightgray solid;
+}
+
+#contact-title {
+    font-size: 40px;
+}
+
+#contact-description {
+    max-width: 400px;
+    color: #a0a0a0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+#contact-fields {
+    display: grid;
+    justify-items: center;
+}
+
+.contact-label {
+    color: #a0a0a0;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.contact-input,
+.contact-textarea {
+    box-sizing: border-box;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    background: #eee;
+    color: #969696;
+}
+
+.contact-button {
+    box-sizing: border-box;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    background-color: #ff742e;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.contact-button:hover {
+    background-color: #e16628;
+}
