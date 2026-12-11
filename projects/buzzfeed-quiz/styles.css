@@ -5,6 +5,7 @@ body {
     grid-template-rows: 1fr 1fr 1fr;
     row-gap: 5px;
     column-gap: 5px;
+    font-size: x-large;
 }
  
 div {
@@ -12,31 +13,31 @@ div {
     padding: 5px;
 }
 
-.seasons {
+#seasons {
     /* display: grid; */
     grid-column: 2/3;
     grid-row: 1/2;
 }
 
-.foods {
+#foods {
     /* display: grid; */
     grid-column: 1/2;
     grid-row: 2/3;
 }
 
-.animals {
+#animals {
     /* display: grid; */
     grid-column: 3/4;
     grid-row: 1/2;
 }
 
-.vacation {
+#vacation {
     /* display: grid; */
     grid-column: 2/3;
     grid-row: 2/3;
 }
 
-.choices {
+#choices {
     /* display: grid; */
     grid-column: 3/4;
     grid-row: 2/3;
@@ -45,6 +46,7 @@ div {
 button {
     grid-column: 1/4;
     grid-row: 3/4;
+    font-size: 100px;
 }
 
 #result {

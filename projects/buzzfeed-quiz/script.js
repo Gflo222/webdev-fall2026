@@ -101,6 +101,7 @@ function getResults() {
         document.getElementById("header").textContent = "NONE!!!";
         document.getElementById("image").src = img1;
         document.getElementById("description").textContent = "You have no power, you are too basic!";
+        result.style.backgroundColor = "grey";
         noMusic.play();
         invisibleMusic.pause();
         wantMusic.pause();
@@ -111,6 +112,7 @@ function getResults() {
         document.getElementById("header").textContent = "SNEEZE!!!";
         document.getElementById("image").src = img2;
         document.getElementById("description").textContent = "You are very annoying and can make other people almost sneeze. have fun with this power.";
+        result.style.backgroundColor = "green";
         sneezeMusic.play();
         noMusic.pause();
         invisibleMusic.pause();
@@ -121,6 +123,7 @@ function getResults() {
         document.getElementById("header").textContent = "TELEPORT!!!";
         document.getElementById("image").src = img3;
         document.getElementById("description").textContent = "You are able to teleport. #bestpower. but only if you think really really hard (if you cant teleport then you arent thinking hard enough).";
+        result.style.backgroundColor = "blue";
         teleportMusic.play();
         sneezeMusic.pause();
         noMusic.pause();
@@ -131,6 +134,7 @@ function getResults() {
         document.getElementById("header").textContent = "CONTROL!!!";
         document.getElementById("image").src = img4;
         document.getElementById("description").textContent = "You can make others do what you want; as long as you chose the right words. (say the right things at the right times and you can rule the world, good luck figuring out the words).";
+        result.style.backgroundColor = "red";
         wantMusic.play();
         teleportMusic.pause();
         sneezeMusic.pause();
@@ -141,11 +145,12 @@ function getResults() {
         document.getElementById("header").textContent = "INVISIBLE!!!";
         document.getElementById("image").src = img5;
         document.getElementById("description").textContent = "There is a tie between some of your power ups so you get option 5, you can turn invisible when you are alone but when another animal is around, you are visable again.";
+        result.style.backgroundColor = "purple";
         invisibleMusic.play();
         wantMusic.pause();
         teleportMusic.pause();
         sneezeMusic.pause();
-        noMusic.play();
+        noMusic.pause();
     }
 
 	
